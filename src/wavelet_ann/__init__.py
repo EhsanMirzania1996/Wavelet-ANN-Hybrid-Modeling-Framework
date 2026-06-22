@@ -1,0 +1,2 @@
+"""Wavelet-ANN modeling package."""
+
